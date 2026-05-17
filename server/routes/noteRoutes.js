@@ -2,11 +2,11 @@ const express = require("express");
 
 const Note = require("../models/Note");
 
-const authMiddleware = require("../middleware/authMiddleware");
+const authmiddleware = require("../middleware/authmiddleware");
 
 const router = express.Router();
 
-router.post("/", authMiddleware, async (req, res) => {
+router.post("/", authmiddleware, async (req, res) => {
 
   try {
 
@@ -30,7 +30,7 @@ router.post("/", authMiddleware, async (req, res) => {
 
 });
 
-router.get("/", authMiddleware, async (req, res) => {
+router.get("/", authmiddleware, async (req, res) => {
 
   try {
 
@@ -50,7 +50,7 @@ router.get("/", authMiddleware, async (req, res) => {
 
 });
 
-router.put("/:id", authMiddleware, async (req, res) => {
+router.put("/:id", authmiddleware, async (req, res) => {
 
   try {
 
@@ -72,7 +72,7 @@ router.put("/:id", authMiddleware, async (req, res) => {
 
 });
 
-router.delete("/:id", authMiddleware, async (req, res) => {
+router.delete("/:id", authmiddleware, async (req, res) => {
 
   try {
 

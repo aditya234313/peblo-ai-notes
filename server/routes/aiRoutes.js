@@ -1,14 +1,14 @@
 const express = require("express");
 
-const authMiddleware = require(
-  "../middleware/authMiddleware"
+const authmiddleware = require(
+  "../middleware/authmiddleware"
 );
 
 const router = express.Router();
 
 router.post(
   "/summarize",
-  authMiddleware,
+  authmiddleware,
   async (req, res) => {
 
     try {
